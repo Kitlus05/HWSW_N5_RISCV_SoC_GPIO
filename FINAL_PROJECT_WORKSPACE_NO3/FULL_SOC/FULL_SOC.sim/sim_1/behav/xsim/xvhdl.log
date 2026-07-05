@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/FCK_BLL_SHT_LIFE/VIVADO/WORK_SPACE_OFFICIAL/FINAL_PROJECT_WORKSPACE_NO3/FULL_SOC/FULL_SOC.ip_user_files/bd/FULL_SOC_DB/ip/FULL_SOC_DB_axi_gpio_0_0/sim/FULL_SOC_DB_axi_gpio_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'FULL_SOC_DB_axi_gpio_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/FCK_BLL_SHT_LIFE/VIVADO/WORK_SPACE_OFFICIAL/FINAL_PROJECT_WORKSPACE_NO3/FULL_SOC/FULL_SOC.ip_user_files/bd/FULL_SOC_DB/ip/FULL_SOC_DB_rst_clk_wiz_100M_0/sim/FULL_SOC_DB_rst_clk_wiz_100M_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'FULL_SOC_DB_rst_clk_wiz_100M_0'

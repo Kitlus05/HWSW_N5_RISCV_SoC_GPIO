@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../bd/FULL_SOC_DB/ip/FULL_SOC_DB_axi_gpio_0_0/sim/FULL_SOC_DB_axi_gpio_0_0.vhd" \
+"../../../bd/FULL_SOC_DB/ip/FULL_SOC_DB_rst_clk_wiz_100M_0/sim/FULL_SOC_DB_rst_clk_wiz_100M_0.vhd" \
+
+nosort

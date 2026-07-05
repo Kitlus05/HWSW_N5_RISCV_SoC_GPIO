@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../IP_RISCV_TOP.srcs/sources_1/imports/rtl/alu.v" \
+"../../../../IP_RISCV_TOP.srcs/sources_1/imports/rtl/axi_lite_master.v" \
+"../../../../IP_RISCV_TOP.srcs/sources_1/imports/rtl/decoder.v" \
+"../../../../IP_RISCV_TOP.srcs/sources_1/imports/rtl/dmem.v" \
+"../../../../IP_RISCV_TOP.srcs/sources_1/imports/rtl/imem.v" \
+"../../../../IP_RISCV_TOP.srcs/sources_1/imports/rtl/regfile.v" \
+"../../../../IP_RISCV_TOP.srcs/sources_1/imports/rtl/riscv_core.v" \
+"../../../../IP_RISCV_TOP.srcs/sources_1/imports/rtl/riscv_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

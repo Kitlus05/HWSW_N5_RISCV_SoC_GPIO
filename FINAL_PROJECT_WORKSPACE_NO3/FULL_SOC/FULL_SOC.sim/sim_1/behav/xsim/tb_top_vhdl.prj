@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../FULL_SOC.ip_user_files/bd/FULL_SOC_DB/ip/FULL_SOC_DB_axi_gpio_0_0/sim/FULL_SOC_DB_axi_gpio_0_0.vhd" \
+"../../../../FULL_SOC.ip_user_files/bd/FULL_SOC_DB/ip/FULL_SOC_DB_rst_clk_wiz_100M_0/sim/FULL_SOC_DB_rst_clk_wiz_100M_0.vhd" \
+
+# Do not sort compile order
+nosort

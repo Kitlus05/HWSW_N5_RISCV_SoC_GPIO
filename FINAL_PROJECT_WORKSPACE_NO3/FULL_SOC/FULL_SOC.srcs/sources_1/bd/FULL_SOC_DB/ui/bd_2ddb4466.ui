@@ -1,0 +1,34 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.15571",
+   "Default View_TopLeft":"254,48",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0.21  2019-05-29 bk=1.5064 VDI=41 GEI=36 GUI=JA:9.0 non-TLS
+#  -string -flagsOSRD
+preplace port leds_8bits -pg 1 -lvl 6 -x 1250 -y 170 -defaultsOSRD
+preplace port sys_clock -pg 1 -lvl 0 -x -60 -y 150 -defaultsOSRD
+preplace port reset_rtl -pg 1 -lvl 0 -x -60 -y 70 -defaultsOSRD
+preplace inst riscv_top_0 -pg 1 -lvl 3 -x 600 -y 80 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 5 -x 1120 -y 170 -defaultsOSRD
+preplace inst clk_wiz -pg 1 -lvl 1 -x 50 -y 140 -defaultsOSRD
+preplace inst rst_clk_wiz_100M -pg 1 -lvl 2 -x 320 -y 110 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 4 -x 850 -y 160 -defaultsOSRD
+preplace inst no_resp_slave_0 -pg 1 -lvl 5 -x 1120 -y 350 -defaultsOSRD
+preplace netloc clk_wiz_clk_out1 1 1 4 150 10 490 10 690 10 1010
+preplace netloc clk_wiz_locked 1 1 1 N 150
+preplace netloc rst_clk_wiz_100M_peripheral_aresetn 1 2 3 NJ 150 700 20 990
+preplace netloc sys_clock_1 1 0 1 NJ 150
+preplace netloc reset_rtl_1 1 0 2 -40 70 140
+preplace netloc rst_clk_wiz_100M_interconnect_aresetn 1 2 1 490 90n
+preplace netloc axi_gpio_0_GPIO 1 5 1 N 170
+preplace netloc riscv_top_0_M_AXI 1 3 1 N 80
+preplace netloc axi_interconnect_0_M00_AXI 1 4 1 N 150
+preplace netloc axi_interconnect_0_M01_AXI 1 4 1 1000 170n
+levelinfo -pg 1 -60 50 320 600 850 1120 1250
+pagesize -pg 1 -db -bbox -sgen -170 0 1370 480
+"
+}
+{
+   "da_axi4_cnt":"8",
+   "da_board_cnt":"4"
+}
